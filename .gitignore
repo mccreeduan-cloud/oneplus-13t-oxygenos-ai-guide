@@ -1,0 +1,17 @@
+*.zip
+*.img
+*.bin
+*.exe
+*.dll
+*.log
+*.pem
+*.key
+*.token
+*.part
+*.sha256
+firmware/
+downloads/
+raw-logs/
+private/
+.env
+.DS_Store
